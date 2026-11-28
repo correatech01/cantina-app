@@ -1,38 +1,62 @@
-# cantina-app
+# 🍽️ Cantina App
 
-This template should help get you started developing with Vue 3 in Vite.
+Aplicação web para gerenciamento de vendas de uma cantina, desenvolvida com Vue.js 3 e JavaScript.
 
-## Recommended IDE Setup
+O projeto busca desenvolver uma interface intuitiva e funcional, aplicando conceitos de desenvolvimento frontend e interação com o usuário.
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## 🚀 Funcionalidades
 
-## Recommended Browser Setup
+- 🛒 Tela de vendas para interação com produtos.
+- ➕ Adição de produtos ao carrinho.
+- 🌙 Modo escuro (Dark Mode).
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+## 🛠️ Tecnologias utilizadas
 
-## Customize configuration
+- Vue.js 3
+- JavaScript
+- Vite
+- HTML5
+- CSS3
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+## 🚧 Status do projeto
 
-## Project Setup
+Em desenvolvimento.
 
-```sh
+Novas funcionalidades e melhorias estão sendo implementadas continuamente.
+
+## ⚙️ Como executar
+
+**1. Clone o repositório:**
+
+```bash
+git clone https://github.com/correatech01/cantina-app.git
+```
+
+**2. Acesse a pasta:**
+
+```bash
+cd cantina-app
+```
+
+**3. Instale as dependências:**
+
+```bash
 npm install
 ```
 
-### Compile and Hot-Reload for Development
+**4. Execute a aplicação:**
 
-```sh
+```bash
 npm run dev
 ```
 
-### Compile and Minify for Production
+## 👨‍💻 Desenvolvedor
 
-```sh
-npm run build
-```
+**Leonardo Correa**
+
+- GitHub: https://github.com/correatech01
+- LinkedIn: https://www.linkedin.com/in/leonardo-correa01/
+
+---
+
+Projeto acadêmico desenvolvido para aprimoramento de conhecimentos em desenvolvimento web.
